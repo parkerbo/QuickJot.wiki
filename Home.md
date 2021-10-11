@@ -1,0 +1,6 @@
+Welcome to the QuickJot wiki!
+QuickJot is a service that provides easy access to creating your own notes, organizing them into notebooks and adding customizable tags to keep your thoughts organized.
+
+## [Database Schema](https://github.com/)
+Schema of the PostgreSQL database
+* [Rendered Image View of Schema](https://dbdiagram.io/embed/61441bea825b5b0146066905)
