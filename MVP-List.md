@@ -14,9 +14,9 @@
 * Notebooks can be given a title. Once created they can be edited or deleted. 
 * Individual notes can be added to a notebook.
 
-# Notebook and Note Search
-* A logged in user can search for a notebook based on the title of the notebook in the search bar.
-* Specific notes can also be searched for and the results will show any matches of a note based on the title of that note.
+# Notebook Search
+* A logged in user can search for a notes within a notebook in the search bar.
+* Specific notes will be searched for and the results will show any matches of a note based on the title of that note and it's content.
 
 # Tags (Bonus)
 * Tags can be created during the note creation process and afterwards on a pre-existing note.
